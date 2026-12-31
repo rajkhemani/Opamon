@@ -1,0 +1,129 @@
+{
+  "profiles": {
+    "lite": [
+      "wan22_5b",
+      "depth_anything_small"
+    ],
+    "full": [
+      "wan22_5b",
+      "wan22_14b",
+      "wan_vace",
+      "phantom",
+      "ltx25",
+      "framepack",
+      "hunyuan15",
+      "skyreels",
+      "musetalk",
+      "latentsync",
+      "depth_anything_small",
+      "rife",
+      "real_esrgan"
+    ]
+  },
+  "models": [
+    {
+      "id": "wan22_5b",
+      "name": "Wan 2.2 TI2V-5B",
+      "role": "previz and hero image to video",
+      "vram_gb": 8,
+      "license": "Apache-2.0, verify model card",
+      "hf_repo": "Wan-AI/Wan2.2-TI2V-5B"
+    },
+    {
+      "id": "wan22_14b",
+      "name": "Wan 2.2 A14B",
+      "role": "high quality text and image to video",
+      "vram_gb": 24,
+      "license": "Apache-2.0, verify model card",
+      "hf_repo": ""
+    },
+    {
+      "id": "wan_vace",
+      "name": "Wan VACE",
+      "role": "pose depth layout control video",
+      "vram_gb": 16,
+      "license": "verify model card",
+      "hf_repo": ""
+    },
+    {
+      "id": "phantom",
+      "name": "Phantom",
+      "role": "subject identity reference",
+      "vram_gb": 16,
+      "license": "verify model card",
+      "hf_repo": ""
+    },
+    {
+      "id": "ltx25",
+      "name": "LTX-2.5",
+      "role": "fast video with sound route",
+      "vram_gb": 16,
+      "license": "revenue condition, verify",
+      "hf_repo": ""
+    },
+    {
+      "id": "framepack",
+      "name": "FramePack",
+      "role": "long image animation low VRAM",
+      "vram_gb": 6,
+      "license": "verify base terms",
+      "hf_repo": ""
+    },
+    {
+      "id": "hunyuan15",
+      "name": "HunyuanVideo 1.5",
+      "role": "realistic motion",
+      "vram_gb": 14,
+      "license": "region exclusions, verify",
+      "hf_repo": ""
+    },
+    {
+      "id": "skyreels",
+      "name": "SkyReels",
+      "role": "human reference video",
+      "vram_gb": 16,
+      "license": "verify model card",
+      "hf_repo": ""
+    },
+    {
+      "id": "musetalk",
+      "name": "MuseTalk 1.5",
+      "role": "lip sync",
+      "vram_gb": 8,
+      "license": "MIT in current listings, verify",
+      "hf_repo": ""
+    },
+    {
+      "id": "latentsync",
+      "name": "LatentSync",
+      "role": "hero lip sync",
+      "vram_gb": 18,
+      "license": "Apache-2.0 in current listings, verify",
+      "hf_repo": ""
+    },
+    {
+      "id": "depth_anything_small",
+      "name": "Depth Anything V2 Small",
+      "role": "depth parallax",
+      "vram_gb": 4,
+      "license": "Apache-2.0 small only, verify",
+      "hf_repo": ""
+    },
+    {
+      "id": "rife",
+      "name": "RIFE",
+      "role": "frame interpolation",
+      "vram_gb": 4,
+      "license": "verify",
+      "hf_repo": ""
+    },
+    {
+      "id": "real_esrgan",
+      "name": "Real-ESRGAN",
+      "role": "4K upscale",
+      "vram_gb": 6,
+      "license": "verify",
+      "hf_repo": ""
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "version": "19.0.0",
+  "categories": [
+    {
+      "name": "Generation",
+      "tools": [
+        "text-to-image",
+        "image-to-video",
+        "text-to-video",
+        "html-video",
+        "voiceover",
+        "subtitles"
+      ],
+      "approvalRequired": false
+    },
+    {
+      "name": "Editing",
+      "tools": [
+        "shot-fix",
+        "caption-fix",
+        "pronunciation-fix",
+        "color-lock",
+        "audio-ducking"
+      ],
+      "approvalRequired": false
+    },
+    {
+      "name": "Publishing",
+      "tools": [
+        "instagram-publish",
+        "linkedin-publish",
+        "youtube-publish",
+        "tiktok-publish",
+        "x-publish"
+      ],
+      "approvalRequired": true
+    },
+    {
+      "name": "Research",
+      "tools": [
+        "market-research",
+        "trend-scan",
+        "competitor-scan",
+        "hook-research"
+      ],
+      "approvalRequired": false
+    },
+    {
+      "name": "Analytics",
+      "tools": [
+        "post-analytics",
+        "cost-ledger",
+        "quality-gate",
+        "growth-audit"
+      ],
+      "approvalRequired": false
+    },
+    {
+      "name": "Files",
+      "tools": [
+        "upload",
+        "preview",
+        "version",
+        "lock",
+        "attach",
+        "restore"
+      ],
+      "approvalRequired": false
+    },
+    {
+      "name": "Payments",
+      "tools": [
+        "invoice",
+        "payment-link",
+        "payout-record"
+      ],
+      "approvalRequired": true
+    }
+  ],
+  "toolRecordFields": [
+    "number",
+    "tool",
+    "input summary",
+    "status",
+    "cost",
+    "proof state",
+    "approval state",
+    "receipt"
+  ]
+}

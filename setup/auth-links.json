@@ -1,0 +1,62 @@
+[
+  {
+    "step": 1,
+    "name": "GitHub login",
+    "url": "https://github.com/login"
+  },
+  {
+    "step": 1,
+    "name": "GitHub new repo",
+    "url": "https://github.com/new"
+  },
+  {
+    "step": 2,
+    "name": "Vercel login",
+    "url": "https://vercel.com/login"
+  },
+  {
+    "step": 2,
+    "name": "Vercel import",
+    "url": "https://vercel.com/new"
+  },
+  {
+    "step": 2,
+    "name": "Vercel token",
+    "url": "https://vercel.com/account/tokens"
+  },
+  {
+    "step": 3,
+    "name": "Neon console",
+    "url": "https://console.neon.tech/"
+  },
+  {
+    "step": 5,
+    "name": "Composio platform",
+    "url": "https://platform.composio.dev/"
+  },
+  {
+    "step": 5,
+    "name": "Composio auth configs",
+    "url": "https://platform.composio.dev?next_page=%2Fauth-configs"
+  },
+  {
+    "step": 6,
+    "name": "Oracle Cloud",
+    "url": "https://cloud.oracle.com/"
+  },
+  {
+    "step": 6,
+    "name": "Cloudflare",
+    "url": "https://dash.cloudflare.com/"
+  },
+  {
+    "step": 7,
+    "name": "Higgsfield API keys",
+    "url": "https://open.higgsfield.ai/api-keys"
+  },
+  {
+    "step": 8,
+    "name": "Stripe API keys",
+    "url": "https://dashboard.stripe.com/apikeys"
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "provider": "composio",
+  "mcpUrl": "https://connect.composio.dev/mcp",
+  "metaTools": [
+    "COMPOSIO_SEARCH_TOOLS",
+    "COMPOSIO_GET_TOOL_SCHEMAS",
+    "COMPOSIO_MULTI_EXECUTE_TOOL",
+    "COMPOSIO_MANAGE_CONNECTIONS",
+    "COMPOSIO_WAIT_FOR_CONNECTIONS"
+  ],
+  "categories": {
+    "communication": [
+      "gmail",
+      "outlook",
+      "slack",
+      "discord",
+      "telegram"
+    ],
+    "docs": [
+      "googledrive",
+      "googledocs",
+      "googlesheets",
+      "notion"
+    ],
+    "productivity": [
+      "googlecalendar",
+      "linear",
+      "jira",
+      "asana",
+      "clickup",
+      "trello"
+    ],
+    "engineering": [
+      "github",
+      "gitlab",
+      "vercel",
+      "supabase"
+    ],
+    "crm": [
+      "hubspot",
+      "salesforce",
+      "zoho",
+      "pipedrive"
+    ],
+    "commerce": [
+      "stripe",
+      "shopify",
+      "quickbooks"
+    ],
+    "social": [
+      "youtube",
+      "instagram",
+      "facebook",
+      "linkedin",
+      "twitter"
+    ],
+    "storage": [
+      "googledrive",
+      "dropbox",
+      "box"
+    ]
+  },
+  "policy": "Discover with COMPOSIO_SEARCH_TOOLS, inspect schema, require tenant approval for write or publish actions, log every execution to audit_logs."
+}

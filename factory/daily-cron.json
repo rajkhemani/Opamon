@@ -1,0 +1,25 @@
+{
+  "timezone": "Asia/Kolkata",
+  "jobs": [
+    {
+      "timeIST": "07:00",
+      "phase": "research",
+      "cronUtc": "30 1 * * *"
+    },
+    {
+      "timeIST": "09:00",
+      "phase": "production",
+      "cronUtc": "30 3 * * *"
+    },
+    {
+      "timeIST": "18:00",
+      "phase": "publish",
+      "cronUtc": "30 12 * * *"
+    },
+    {
+      "timeIST": "22:00",
+      "phase": "growth",
+      "cronUtc": "30 16 * * *"
+    }
+  ]
+}

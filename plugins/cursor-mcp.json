@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "luxor9": {
+      "url": "https://studio.luxor9.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_TENANT_TOKEN"
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+name: full-render-4k
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: Project folder
+        required: true
+        default: projects/demo30
+      renderer:
+        description: moviepy or ffmpeg
+        required: true
+        default: moviepy
+      profile:
+        description: Render profile
+        required: true
+        default: brand_4k_vertical
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    env:
+      RENDER_PROFILE: ${{ inputs.profile }}
+      FINAL_RENDERER: ${{ inputs.renderer }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          pip install -r finish/requirements.txt
+      - run: |
+          if [ "${{ inputs.renderer }}" = "moviepy" ]; then
+            python finish/moviepy_render.py "${{ inputs.project }}"
+          else
+            python finish/render.py "${{ inputs.project }}"
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: final-4k-video
+          path: ${{ inputs.project }}/exports/*.mp4
+          retention-days: 7

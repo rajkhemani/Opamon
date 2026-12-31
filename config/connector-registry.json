@@ -1,0 +1,102 @@
+{
+  "version": "19.0.0",
+  "placement": "Tools drawer and Agency, never home chip wall",
+  "connectors": [
+    {
+      "name": "Instagram",
+      "auth": "OAuth per tenant",
+      "scopes": [
+        "publish",
+        "analytics"
+      ],
+      "proofState": "Locked"
+    },
+    {
+      "name": "LinkedIn",
+      "auth": "OAuth per tenant",
+      "scopes": [
+        "publish",
+        "analytics"
+      ],
+      "proofState": "Locked"
+    },
+    {
+      "name": "YouTube",
+      "auth": "OAuth per tenant",
+      "scopes": [
+        "upload",
+        "analytics"
+      ],
+      "proofState": "Locked"
+    },
+    {
+      "name": "TikTok",
+      "auth": "OAuth per tenant",
+      "scopes": [
+        "publish",
+        "analytics"
+      ],
+      "proofState": "Locked"
+    },
+    {
+      "name": "X",
+      "auth": "OAuth per tenant",
+      "scopes": [
+        "publish",
+        "analytics"
+      ],
+      "proofState": "Locked"
+    },
+    {
+      "name": "Canva",
+      "auth": "OAuth per tenant",
+      "scopes": [
+        "design import",
+        "export"
+      ],
+      "proofState": "Locked"
+    },
+    {
+      "name": "Google Drive",
+      "auth": "OAuth per tenant",
+      "scopes": [
+        "files read",
+        "files write"
+      ],
+      "proofState": "Locked"
+    },
+    {
+      "name": "Notion",
+      "auth": "OAuth per tenant",
+      "scopes": [
+        "pages read",
+        "pages write"
+      ],
+      "proofState": "Locked"
+    },
+    {
+      "name": "Slack",
+      "auth": "OAuth per tenant",
+      "scopes": [
+        "notify",
+        "approve"
+      ],
+      "proofState": "Locked"
+    },
+    {
+      "name": "WhatsApp",
+      "auth": "Business API per tenant",
+      "scopes": [
+        "notify",
+        "approve"
+      ],
+      "proofState": "Locked"
+    }
+  ],
+  "mcp": {
+    "hosted": true,
+    "tenantAuth": true,
+    "composio": true,
+    "toolRecords": true
+  }
+}

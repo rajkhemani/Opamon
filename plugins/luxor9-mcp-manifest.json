@@ -1,0 +1,23 @@
+{
+  "name": "LUXOR9 Brain Factory",
+  "version": "9.0.0",
+  "mcpServerUrl": "https://studio.luxor9.com/api/mcp",
+  "transport": "streamable_http_json_rpc",
+  "auth": "Bearer tenant token or OAuth",
+  "tools": [
+    "brain.get_context",
+    "brain.brand_kit",
+    "brain.propose_memory",
+    "brain.apply_explicit_change",
+    "factory.run_daily",
+    "quality.audit",
+    "growth.audit",
+    "connector.list",
+    "connector.connect",
+    "distribution.publish_plan"
+  ],
+  "safety": {
+    "lockedMemory": "change only explicit user command",
+    "publish": "human approval required"
+  }
+}

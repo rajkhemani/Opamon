@@ -1,0 +1,53 @@
+
+services:
+  worker-server:
+    build:
+      context: .
+      dockerfile: workers/server/Dockerfile
+    container_name: luxor9-worker-server
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      - COMFYUI_URL=${COMFYUI_URL:-http://host.docker.internal:8188}
+      - BLENDER_BIN=${BLENDER_BIN:-blender}
+      - RENDER_PROFILE=${RENDER_PROFILE:-brand_4k_vertical}
+      - FINAL_RENDERER=${FINAL_RENDERER:-moviepy}
+      - WORKER_TOKEN=${WORKER_TOKEN:-}
+      - WORKER_WEBHOOK_SECRET=${WORKER_WEBHOOK_SECRET:-}
+      - LUXOR9_WEBHOOK_URL=${LUXOR9_WEBHOOK_URL:-}
+    volumes:
+      - ./projects:/app/projects
+      - ./jobs:/app/jobs
+      - ./models:/app/models
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  comfyui:
+    image: yanwk/comfyui-boot:cu124-slim
+    container_name: luxor9-comfyui
+    restart: unless-stopped
+    profiles: ["gpu"]
+    ports:
+      - "127.0.0.1:8188:8188"
+    volumes:
+      - ./models/comfyui:/root/ComfyUI/models
+      - ./workers/comfyui/workflows:/root/ComfyUI/user/default/workflows
+      - ./projects:/root/ComfyUI/output/luxor9
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  blender-worker:
+    image: linuxserver/blender:latest
+    container_name: luxor9-blender-worker
+    restart: unless-stopped
+    profiles: ["blender"]
+    volumes:
+      - ./projects:/projects
+      - ./workers/blender:/scripts
+    command: ["sleep", "infinity"]

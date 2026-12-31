@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Luxor9 Timeline",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "project",
+    "tenantSlug",
+    "shots"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string"
+    },
+    "project": {
+      "type": "string"
+    },
+    "tenantSlug": {
+      "type": "string"
+    },
+    "render_profile": {
+      "type": "string"
+    },
+    "final_renderer": {
+      "type": "string"
+    },
+    "shots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "duration",
+          "preset",
+          "seed"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "duration": {
+            "type": "number"
+          },
+          "preset": {
+            "type": "string"
+          },
+          "seed": {
+            "type": "integer"
+          },
+          "status": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "version": "19.0.0",
+  "name": "OPA Chat Interface",
+  "principle": "Speak or type. Reasoning becomes records. Tools act only with proof and approval.",
+  "layout": {
+    "desktop": [
+      "File Vault rail",
+      "Chat and voice center",
+      "Reasoning and tool proof rail"
+    ],
+    "mobile": [
+      "Chat",
+      "Files",
+      "Tools",
+      "Approval"
+    ],
+    "primaryAction": "Speak",
+    "secondaryAction": "Send",
+    "stopAction": "Stop"
+  },
+  "composer": {
+    "tokens": [
+      {
+        "token": "@",
+        "meaning": "attach file or folder"
+      },
+      {
+        "token": "#",
+        "meaning": "target shot, job, or record"
+      },
+      {
+        "token": "/",
+        "meaning": "run skill"
+      },
+      {
+        "token": "+",
+        "meaning": "add tool, plugin, or connector"
+      }
+    ],
+    "actions": [
+      "Speak",
+      "Attach",
+      "Command",
+      "Send",
+      "Stop"
+    ],
+    "placeholder": "Speak one line, or type @file #S03 /fix-shot"
+  },
+  "voice": {
+    "mode": "real-time duplex",
+    "states": [
+      "Idle",
+      "Listening",
+      "Thinking",
+      "Speaking",
+      "Interrupted",
+      "Fixing",
+      "Approval",
+      "Sealed",
+      "Published",
+      "Failed"
+    ],
+    "bargeInStopMs": 150,
+    "transcript": "field notes with speaker labels",
+    "prosody": "changes feel, never permission"
+  },
+  "reasoningRecords": [
+    "Intent",
+    "Plan",
+    "Evidence",
+    "Tool call",
+    "Cost",
+    "Risk",
+    "Approval need",
+    "Next action"
+  ],
+  "messageTypes": [
+    "user voice",
+    "user text",
+    "assistant voice",
+    "assistant text",
+    "tool record",
+    "file record",
+    "approval record",
+    "receipt record",
+    "error record"
+  ],
+  "rules": [
+    "Reasoning summary is visible as records, not hidden chain text.",
+    "Every tool call leaves number, status, cost, and proof state.",
+    "No publish without exact draft approval.",
+    "Connectors live in Tools drawer, not home chip wall.",
+    "Brand kit lives in File Vault and Brain Lock."
+  ]
+}

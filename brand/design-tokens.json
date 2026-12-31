@@ -1,0 +1,226 @@
+{
+  "name": "OPA by Luxor9 OS",
+  "meaning": "One Person Agency",
+  "version": "18.0.0",
+  "brandKitStatus": "applied_black_greyish_luxor9_kit",
+  "brandKitSource": "Luxor9.com user direction plus black greyish correction",
+  "color": {
+    "background": "#0B0B0C",
+    "surface": "#121214",
+    "panel": "#17181A",
+    "panelRaised": "#1D1E21",
+    "text": "#ECEDEF",
+    "muted": "rgba(236,237,239,0.64)",
+    "faint": "rgba(236,237,239,0.40)",
+    "line": "rgba(236,237,239,0.16)",
+    "lineStrong": "rgba(236,237,239,0.34)",
+    "dot": "#F4F5F7",
+    "inverseText": "#0B0B0C",
+    "dangerSignal": "#E5484D",
+    "grey100": "#F4F5F7",
+    "grey300": "#C9CCD1",
+    "grey500": "#8B9096",
+    "grey700": "#4A4D52",
+    "grey900": "#17181A"
+  },
+  "accentRule": "Black greyish only. White dot, grey line, and empty space are the accent. Red only as VETO or danger signal, never decoration.",
+  "wordmark": {
+    "text": "Luxor9",
+    "case": "sentence",
+    "position": "top-left"
+  },
+  "label": {
+    "font": "mono",
+    "case": "uppercase",
+    "letterSpacing": "0.18em",
+    "position": "top-right"
+  },
+  "headline": {
+    "case": "sentence",
+    "align": "left",
+    "weight": 400,
+    "rule": "Large, calm, no all-caps shouting."
+  },
+  "motif": {
+    "name": "concentric oval tunnel",
+    "elements": [
+      "thin grey-white oval line art",
+      "dashed horizontal axis",
+      "one white dot",
+      "dot moves with progress or voice state"
+    ]
+  },
+  "footer": {
+    "left": "mono label and number",
+    "right": "progress dashes"
+  },
+  "typography": {
+    "display": "Inter Tight, Inter, SF Pro Display, Helvetica Neue, sans-serif",
+    "body": "Inter, SF Pro Text, Helvetica Neue, sans-serif",
+    "mono": "IBM Plex Mono, SF Mono, JetBrains Mono, monospace",
+    "hindi": "Noto Sans Devanagari",
+    "arabic": "Noto Naskh Arabic"
+  },
+  "radius": {
+    "phone": 0,
+    "panel": 2,
+    "card": 2,
+    "pill": 999
+  },
+  "motion": {
+    "dotTravelMs": 520,
+    "cardEnterMs": 360,
+    "bargeInMs": 120,
+    "easing": "cubic-bezier(0.22,1,0.36,1)",
+    "rule": "Dot moves. Lines reveal. Nothing bounces."
+  },
+  "voiceStates": [
+    "idle",
+    "listening",
+    "thinking",
+    "speaking",
+    "interrupted",
+    "tool_running",
+    "approval_required",
+    "rendering",
+    "qa_failed",
+    "ready"
+  ],
+  "qualityGates": {
+    "firstAudioP50Ms": 450,
+    "firstAudioP95Ms": 800,
+    "bargeInStopMs": 150,
+    "taskSuccessRate": 0.95,
+    "mos": 4.3
+  },
+  "ux": {
+    "principle": "Voice first. Screen proof. Approval always human.",
+    "primaryActionRule": "One primary action per screen. Secondary actions stay grey and quiet.",
+    "touchTargetMinPx": 48,
+    "thumbZone": "Primary voice and approval actions sit in lower third on mobile.",
+    "spacingPx": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      32,
+      40,
+      56,
+      72
+    ],
+    "typeScalePx": {
+      "label": 11,
+      "body": 15,
+      "bodyLarge": 17,
+      "title": 24,
+      "headline": 42,
+      "display": 64
+    },
+    "focusRing": "2px solid #ECEDEF with 3px offset on black",
+    "contrast": {
+      "textOnBackground": "15.9:1 target",
+      "mutedOnBackground": "7.2:1 target",
+      "linePurpose": "structure only, never meaning alone"
+    },
+    "stateFeedbackMs": {
+      "tap": 80,
+      "voiceState": 120,
+      "bargeInStop": 150,
+      "approvalSeal": 360
+    },
+    "reducedMotion": "Dot stops travelling. State text and progress dashes still change.",
+    "emptyStateRule": "One sentence. One action. No illustration clutter.",
+    "errorRule": "Say what stopped, why it stopped, and the voice fix.",
+    "approvalRule": "Exact draft, cost, target, and risk visible before approve.",
+    "navigation": [
+      "Voice",
+      "Shots",
+      "Languages",
+      "Quality",
+      "Approval",
+      "Brain",
+      "Agency"
+    ],
+    "navigationRule": "One navigation system only: desktop rail, mobile bottom nav.",
+    "labelMinPx": 12,
+    "recordRadiusPx": 2,
+    "proofStateLabels": [
+      "Proven",
+      "Target",
+      "Locked",
+      "Receipt",
+      "Failed with fix"
+    ]
+  },
+  "components": {
+    "voiceButton": {
+      "sizePx": 72,
+      "shape": "circle",
+      "fill": "#ECEDEF",
+      "icon": "#0B0B0C",
+      "states": [
+        "idle",
+        "listening",
+        "speaking",
+        "interrupted",
+        "approval_required"
+      ]
+    },
+    "recordCard": {
+      "background": "#17181A",
+      "border": "rgba(236,237,239,0.16)",
+      "radiusPx": 2,
+      "paddingPx": 20
+    },
+    "stateChip": {
+      "heightPx": 40,
+      "radiusPx": 999,
+      "selectedFill": "#ECEDEF",
+      "selectedText": "#0B0B0C",
+      "idleBorder": "rgba(236,237,239,0.34)"
+    },
+    "approvalSeal": {
+      "primary": "Approve exact draft",
+      "secondary": "Stop",
+      "danger": "Veto"
+    },
+    "progressDashes": {
+      "count": 5,
+      "widthPx": 34,
+      "heightPx": 3,
+      "gapPx": 8
+    }
+  },
+  "removedFromMainFlow": [
+    "duplicate navigation",
+    "flow chips",
+    "brand kit section",
+    "connector chip wall on home",
+    "placeholder shot icons",
+    "soft generic cards",
+    "tiny explanatory labels",
+    "waiting cards with no decision",
+    "claims without proof state"
+  ],
+  "aPlusTest": {
+    "name": "Stranger test",
+    "steps": [
+      "Speak one line",
+      "See shots",
+      "Fix one shot by voice",
+      "Understand cost and risk",
+      "Approve exact draft",
+      "Receive publish receipt"
+    ],
+    "passRule": "No step asks what to tap next.",
+    "targets": {
+      "firstActionSeconds": 3,
+      "approvalComprehensionSeconds": 10,
+      "bargeInStopMs": 150,
+      "taskSuccessRate": 0.95,
+      "mos": 4.3
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "benchmark": "luxor9-vs-elevenlabs-voice",
+  "tasks": 30,
+  "languages": [
+    "hi-IN",
+    "hi-Latn-IN",
+    "en-IN",
+    "ur-PK",
+    "ar-AE",
+    "es-MX"
+  ],
+  "environments": [
+    "quiet",
+    "fan",
+    "street",
+    "bluetooth",
+    "speakerphone"
+  ],
+  "devices": [
+    "mid_android",
+    "flagship_android",
+    "iphone"
+  ],
+  "networks": [
+    "wifi",
+    "5g",
+    "weak_4g"
+  ],
+  "winnerRule": "winner null if any metric missing; better claim only if all gates pass and weighted metric wins exceed ElevenLabs"
+}

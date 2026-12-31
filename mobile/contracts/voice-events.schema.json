@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VoiceEvent",
+  "type": "object",
+  "required": [
+    "type",
+    "sessionId",
+    "ts"
+  ],
+  "properties": {
+    "type": {
+      "enum": [
+        "transcript_partial",
+        "transcript_final",
+        "agent_speech_start",
+        "agent_speech_stop",
+        "barge_in",
+        "tool_start",
+        "tool_result",
+        "approval_required",
+        "render_progress",
+        "error"
+      ]
+    },
+    "sessionId": {
+      "type": "string"
+    },
+    "ts": {
+      "type": "string"
+    },
+    "payload": {
+      "type": "object"
+    }
+  }
+}

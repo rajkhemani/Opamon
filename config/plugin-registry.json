@@ -1,0 +1,29 @@
+{
+  "version": "19.0.0",
+  "manifestFields": [
+    "name",
+    "version",
+    "author",
+    "permissions",
+    "tools",
+    "skills",
+    "connectors",
+    "sandbox",
+    "signature",
+    "pricing"
+  ],
+  "rules": [
+    "Plugins run sandboxed.",
+    "Plugin permissions are tenant scoped.",
+    "Plugin tool calls leave records.",
+    "Publishing plugins require exact draft approval.",
+    "Unsigned plugins stay locked."
+  ],
+  "states": [
+    "Installed",
+    "Locked",
+    "Update available",
+    "Permission needed",
+    "Failed with fix"
+  ]
+}
