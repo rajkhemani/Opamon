@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "11.0.0",
+  "studioVersion": "11.0.0",
+  "releaseChannel": "stable",
+  "tenantIsolation": "organization_id",
+  "agentFramework": "langchain-deepagents",
+  "mcp": {
+    "luxor9Server": "mcp/luxor9_mcp_server.py",
+    "composioUrl": "https://connect.composio.dev/mcp"
+  },
+  "render": {
+    "profile": "brand_4k_vertical",
+    "finalRenderer": "moviepy",
+    "blenderEveryShot": true
+  },
+  "versioning": {
+    "gitNative": true,
+    "snapshotBeforeRender": true,
+    "deterministicSeeds": true
+  },
+  "liveStudio": {
+    "agentChat": true,
+    "connectorOAuthPerTenant": true,
+    "hostedMcpTenantAuth": true,
+    "oneClickFilmJob": true
+  },
+  "authDbProof": {
+    "realAuth": true,
+    "databasePersistence": true,
+    "proofFilm": true
+  },
+  "setupKit": {
+    "wizard": "/setup",
+    "tapAuthLinks": true,
+    "pushVercelEnv": true,
+    "lockdown": true
+  },
+  "creatorFactory": {
+    "dailyCron": true,
+    "humanInLoop": true,
+    "qualityGates": true,
+    "versionControl": true,
+    "maxPremiumDurationSec": 300,
+    "connectors": [
+      "instagram",
+      "linkedin",
+      "canva",
+      "youtube",
+      "tiktok",
+      "facebook",
+      "threads",
+      "x",
+      "pinterest"
+    ]
+  },
+  "brainLayer": {
+    "gradedMemory": true,
+    "grades": [
+      "G0",
+      "G1",
+      "G2",
+      "G3",
+      "G4",
+      "G5"
+    ],
+    "changeOnlyOnExplicitUserCommand": true,
+    "restartRequired": false
+  },
+  "mcpPlugins": {
+    "server": "/api/mcp",
+    "externalAgents": [
+      "chatgpt",
+      "claude",
+      "cursor",
+      "windsurf",
+      "vscode",
+      "codex",
+      "n8n",
+      "langchain_deepagents",
+      "composio"
+    ]
+  },
+  "generationModes": [
+    "text_to_image",
+    "image_to_video",
+    "text_to_video",
+    "html_to_video_hyperframes",
+    "html_to_video_bloodmotion",
+    "bloodshot_code_film",
+    "nvidia_nano_code2video",
+    "remotion_react",
+    "motion_canvas_ts",
+    "manim_python",
+    "template_to_website",
+    "multilingual_video",
+    "world_language_dubbing",
+    "website_i18n",
+    "sign_language_accessibility"
+  ],
+  "templateFactory": true,
+  "worldLanguages": {
+    "registry": "ISO 639 and BCP 47",
+    "tiers": [
+      "A native",
+      "B assisted",
+      "C long-tail",
+      "S sign"
+    ],
+    "customTagAccepted": true,
+    "rtl": true,
+    "signLanguages": true,
+    "nativeFirst": true
+  }
+}

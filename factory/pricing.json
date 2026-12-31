@@ -1,0 +1,29 @@
+{
+  "plans": [
+    {
+      "id": "creator_lite",
+      "inr": 499,
+      "usd": 7,
+      "maxDurationSec": 30
+    },
+    {
+      "id": "creator_pro",
+      "inr": 999,
+      "usd": 15,
+      "maxDurationSec": 60
+    },
+    {
+      "id": "brand_studio",
+      "inr": 1999,
+      "usd": 29,
+      "maxDurationSec": 120
+    },
+    {
+      "id": "premium_film",
+      "inr": 4999,
+      "usd": 79,
+      "maxDurationSec": 300
+    }
+  ],
+  "positioning": "Low price full outcome factory, not credit selling"
+}

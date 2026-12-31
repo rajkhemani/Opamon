@@ -1,0 +1,11 @@
+#cloud-config
+package_update: true
+packages:
+  - docker.io
+  - docker-compose
+  - ffmpeg
+  - git
+runcmd:
+  - systemctl enable docker
+  - systemctl start docker
+  - echo "Clone LUXOR9 repo, set WORKER_TOKEN, run docker compose up -d"

@@ -1,0 +1,5 @@
+{
+  "name": "LUXOR9 Brain Factory",
+  "serverUrl": "https://studio.luxor9.com/api/mcp",
+  "auth": "OAuth or Bearer"
+}

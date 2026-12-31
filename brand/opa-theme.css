@@ -1,0 +1,14 @@
+:root{
+  --luxor-bg:#0B0B0C; --luxor-surface:#121214; --luxor-panel:#17181A; --luxor-panel-raised:#1D1E21;
+  --luxor-text:#ECEDEF; --luxor-muted:rgba(236,237,239,.64); --luxor-faint:rgba(236,237,239,.40);
+  --luxor-line:rgba(236,237,239,.16); --luxor-line-strong:rgba(236,237,239,.34);
+  --luxor-dot:#F4F5F7; --luxor-inverse:#0B0B0C; --luxor-danger:#E5484D;
+  --luxor-grey-100:#F4F5F7; --luxor-grey-300:#C9CCD1; --luxor-grey-500:#8B9096; --luxor-grey-700:#4A4D52; --luxor-grey-900:#17181A;
+  --luxor-ease:cubic-bezier(.22,1,.36,1);
+}
+body{background:var(--luxor-bg);color:var(--luxor-text)}
+.luxor-wordmark{font-family:Inter Tight,Inter,Helvetica Neue,sans-serif;font-weight:400;letter-spacing:-.02em}
+.luxor-label{font-family:IBM Plex Mono,SF Mono,monospace;text-transform:uppercase;letter-spacing:.18em;color:var(--luxor-muted)}
+.luxor-panel{background:var(--luxor-panel);border:1px solid var(--luxor-line);border-radius:2px}
+.luxor-hairline{height:1px;background:var(--luxor-line)}
+.luxor-progress{display:flex;gap:8px}.luxor-progress span{width:34px;height:3px;background:rgba(236,237,239,.28)}.luxor-progress span.active{background:var(--luxor-text)}

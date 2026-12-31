@@ -1,0 +1,6 @@
+deepagents
+langchain
+langgraph
+langchain-mcp-adapters
+httpx
+pydantic

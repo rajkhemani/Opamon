@@ -1,0 +1,9 @@
+{
+  "install": "bash .agents/setup.sh",
+  "terminals": [
+    {
+      "name": "Next.js Dev Server",
+      "command": "NEXT_TELEMETRY_DISABLED=1 npm run dev"
+    }
+  ]
+}

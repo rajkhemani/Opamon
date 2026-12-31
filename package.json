@@ -1,0 +1,33 @@
+{
+  "name": "luxor9-all-world-languages-factory",
+  "version": "19.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "db:migrate": "node scripts/db-migrate.mjs",
+    "setup": "node scripts/setup-wizard.mjs",
+    "setup:push-env": "node scripts/push-vercel-env.mjs",
+    "setup:health": "node scripts/healthcheck.mjs",
+    "test": "node --test tests/",
+    "test:coverage": "node --experimental-test-coverage --test tests/",
+    "syntax": "node scripts/ci-syntax.mjs",
+    "audit:package": "node scripts/package-audit.mjs",
+    "gate:proof": "node scripts/proof-gate.mjs",
+    "env:validate": "node scripts/env-validate.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "deploy:gate": "node scripts/deploy-gate.mjs",
+    "gate:voice": "node scripts/voice-gate.mjs"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "pg": "^8.13.1"
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "type": "module"
+}

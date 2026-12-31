@@ -1,0 +1,48 @@
+{
+  "version": "19.0.0",
+  "skills": [
+    {
+      "command": "/brand-lock",
+      "name": "Brand Lock",
+      "purpose": "Protect brand kit, flow, quality, language locks"
+    },
+    {
+      "command": "/fix-shot",
+      "name": "Fix Shot",
+      "purpose": "Repair one shot by voice or text"
+    },
+    {
+      "command": "/language-qa",
+      "name": "Language QA",
+      "purpose": "Translation, pronunciation, caption sync checks"
+    },
+    {
+      "command": "/approval-audit",
+      "name": "Approval Audit",
+      "purpose": "Exact draft, cost, rights, risk review"
+    },
+    {
+      "command": "/publish-receipt",
+      "name": "Publish Receipt",
+      "purpose": "Platform proof after publish"
+    },
+    {
+      "command": "/cost-guard",
+      "name": "Cost Guard",
+      "purpose": "Estimate, cap, and ledger control"
+    },
+    {
+      "command": "/research",
+      "name": "Research",
+      "purpose": "Market, trend, competitor, hook evidence"
+    }
+  ],
+  "skillRecordFields": [
+    "command",
+    "version",
+    "input",
+    "output",
+    "score",
+    "proof state"
+  ]
+}

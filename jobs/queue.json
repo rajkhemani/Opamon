@@ -1,0 +1,17 @@
+[
+  {
+    "id": "demo30_03_transform",
+    "status": "keyframe_approved",
+    "worker": "kaggle_wangp",
+    "model": "wan22_fastwan_5b",
+    "preset": "orbit_360",
+    "prompt": "Founder in dark premium room, one command, agents execute, slow 360 orbit, gold rim light",
+    "negative": "face change, wardrobe change, text, logo, extra people",
+    "width": 480,
+    "height": 832,
+    "frames": 81,
+    "steps": 8,
+    "seed": 9001,
+    "output": "shots/03_transform.mp4"
+  }
+]

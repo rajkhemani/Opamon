@@ -1,0 +1,73 @@
+{
+  "id": "proof_local_run",
+  "status": "ready_to_execute",
+  "tenantSlug": "luxor9",
+  "brief": "30 second vertical premium LUXOR9 brand film. Founder in black premium outfit, dark monolith studio, hook crash zoom, confident orbit, dialogue: Wi-Fi off. Mind on. This is LUXOR9. Logo lockup final 3 seconds.",
+  "luxor9": {
+    "status": "queued_demo",
+    "job": "one-click film job created by /api/proof/run",
+    "worker": "dispatches when WORKER_SERVER_URL is set"
+  },
+  "higgsfield": {
+    "status": "awaiting_credentials",
+    "note": "HF_API_KEY_ID and HF_API_KEY_SECRET with funded API balance required for live competitor execution",
+    "promptPack": [
+      {
+        "shot": "S01",
+        "preset": "crash zoom",
+        "prompt": "Vertical 9:16 cinematic crash zoom into confident founder in black premium outfit inside dark monolith studio, dramatic rim light, sharp identity, premium minimalism"
+      },
+      {
+        "shot": "S02",
+        "preset": "360 orbit",
+        "prompt": "Vertical 9:16 smooth 360 orbit around same founder, same face, same wardrobe, dark monolith panels, cinematic lens"
+      },
+      {
+        "shot": "S03",
+        "preset": "dolly push dialogue",
+        "prompt": "Vertical 9:16 dolly push close-up, founder says: Wi-Fi off. Mind on. This is LUXOR9. Natural lip sync"
+      },
+      {
+        "shot": "S04",
+        "preset": "tracking proof",
+        "prompt": "Vertical 9:16 side tracking shot, founder walks past glowing agent command screens, same identity and wardrobe"
+      },
+      {
+        "shot": "S05",
+        "preset": "hero lockup",
+        "prompt": "Vertical 9:16 hero lockup, founder centered, dark monolith, clean negative space for LUXOR9 logo"
+      }
+    ]
+  },
+  "scorecard": {
+    "criteria": [
+      {
+        "id": "identity",
+        "max": 20
+      },
+      {
+        "id": "camera",
+        "max": 20
+      },
+      {
+        "id": "motion",
+        "max": 15
+      },
+      {
+        "id": "audio",
+        "max": 15
+      },
+      {
+        "id": "brand",
+        "max": 15
+      },
+      {
+        "id": "finish",
+        "max": 15
+      }
+    ],
+    "luxor9": {},
+    "higgsfield": {},
+    "winner": null
+  }
+}

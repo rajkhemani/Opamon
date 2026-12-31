@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "luxor9": {
+      "transport": "streamable_http",
+      "url": "https://studio.luxor9.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_TENANT_TOKEN"
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "version": "19.0.0",
+  "folders": [
+    "Brand Kit",
+    "Briefs",
+    "Shots",
+    "Renders",
+    "Languages",
+    "Approvals",
+    "Receipts",
+    "Client Assets"
+  ],
+  "actions": [
+    "Upload",
+    "Preview",
+    "Attach to chat",
+    "Version",
+    "Lock",
+    "Rename",
+    "Move",
+    "Share",
+    "Trash",
+    "Restore",
+    "Audit"
+  ],
+  "fileRecordFields": [
+    "name",
+    "folder",
+    "type",
+    "size",
+    "version",
+    "lock state",
+    "owner",
+    "updated",
+    "proof state"
+  ],
+  "rules": [
+    "Brand Kit folder is locked by Brain Lock.",
+    "Attach file with @ token or drag into chat.",
+    "Every version keeps author, time, reason.",
+    "Trash is reversible until retention expiry.",
+    "Tenant files never mix."
+  ],
+  "previewTypes": [
+    "image",
+    "video",
+    "audio",
+    "pdf",
+    "doc",
+    "sheet",
+    "slides",
+    "text",
+    "code"
+  ]
+}

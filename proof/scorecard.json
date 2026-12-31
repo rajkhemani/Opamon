@@ -1,0 +1,31 @@
+{
+  "criteria": [
+    {
+      "id": "identity",
+      "max": 20
+    },
+    {
+      "id": "camera",
+      "max": 20
+    },
+    {
+      "id": "motion",
+      "max": 15
+    },
+    {
+      "id": "audio",
+      "max": 15
+    },
+    {
+      "id": "brand",
+      "max": 15
+    },
+    {
+      "id": "finish",
+      "max": 15
+    }
+  ],
+  "luxor9": {},
+  "higgsfield": {},
+  "winner": null
+}

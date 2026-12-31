@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VoiceSessionResponse",
+  "type": "object",
+  "required": [
+    "transport",
+    "url",
+    "room",
+    "identity",
+    "token",
+    "expiresInSec"
+  ],
+  "properties": {
+    "transport": {
+      "const": "livekit_webrtc"
+    },
+    "url": {
+      "type": "string"
+    },
+    "room": {
+      "type": "string"
+    },
+    "identity": {
+      "type": "string"
+    },
+    "token": {
+      "type": "string"
+    },
+    "expiresInSec": {
+      "type": "integer"
+    }
+  }
+}

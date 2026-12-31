@@ -1,0 +1,37 @@
+{
+  "project": "demo30",
+  "format": "9:16",
+  "fps": 30,
+  "shots": [
+    {
+      "id": "01_hook",
+      "file": "shots/01_hook.mp4",
+      "duration": 3,
+      "status": "hero_approved"
+    },
+    {
+      "id": "02_problem",
+      "file": "shots/02_problem.mp4",
+      "duration": 7,
+      "status": "hero_approved"
+    },
+    {
+      "id": "03_transform",
+      "file": "shots/03_transform.mp4",
+      "duration": 12,
+      "status": "hero_approved"
+    },
+    {
+      "id": "04_lockup",
+      "file": "shots/04_lockup.mp4",
+      "duration": 8,
+      "status": "hero_approved"
+    }
+  ],
+  "voice": "audio/voice_locked.wav",
+  "music": "audio/music.mp3",
+  "music_volume": 0.12,
+  "logo": "../../public/logo.svg",
+  "logo_from_sec": 27,
+  "output": "exports/demo30_9x16.mp4"
+}

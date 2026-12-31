@@ -1,0 +1,20 @@
+name: finish-video
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: Project folder
+        required: true
+        default: projects/demo30
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: python finish/render.py "${{ inputs.project }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: final-video
+          path: ${{ inputs.project }}/exports/*.mp4
+          retention-days: 7
