@@ -3,12 +3,14 @@
 
 import { useMemo, useState } from "react";
 import AuthPanel from "@/app/components/AuthPanel";
+import LiveStudio from "@/app/components/LiveStudio";
 import ProofFilm from "@/app/components/ProofFilm";
 import CreatorFactory from "@/app/components/CreatorFactory";
 import BrainLayer from "@/app/components/BrainLayer";
 import GenerationStudio from "@/app/components/GenerationStudio";
 import WorldLanguages from "@/app/components/WorldLanguages";
 import { PRESETS, JOB_TYPES, STATUS_FLOW, SEED_SHOTS, QUOTA, QA_AREAS, makeJob } from "@/lib/engine";
+import { TENANTS } from "@/lib/tenancy";
 
 export default function Home() {
   const [shots, setShots] = useState(SEED_SHOTS);
